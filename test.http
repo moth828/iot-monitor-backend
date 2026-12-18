@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/devices
+Content-Type: application/json
+
+{
+  "deviceName": "智能电表-A1",
+  "deviceCode": "DEV-002",
+  "status": 0
+}
